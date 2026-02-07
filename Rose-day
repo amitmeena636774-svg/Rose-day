@@ -1,0 +1,81 @@
+index.html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rose Day Radhika 🌹</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: radial-gradient(circle at top, #2b0000, #000);
+        font-family: 'Georgia', serif;
+        color: #fff;
+        text-align: center;
+        overflow: hidden;
+    }
+    .container {
+        max-width: 90%;
+        padding: 20px;
+        z-index: 2;
+    }
+    .rose {
+        font-size: 90px;
+        animation: float 4s ease-in-out infinite;
+        filter: drop-shadow(0 0 15px red);
+    }
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+    .shayari {
+        margin-top: 20px;
+        font-size: 18px;
+        line-height: 1.8;
+        color: #ffd6e8;
+    }
+    .names {
+        margin-top: 25px;
+        font-size: 20px;
+        color: #ff9acb;
+    }
+    .glow {
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, rgba(255,0,80,0.3), transparent 70%);
+        animation: pulse 6s infinite;
+    }
+    @keyframes pulse {
+        0%,100% { transform: scale(1); opacity: 0.6; }
+        50% { transform: scale(1.3); opacity: 1; }
+    }
+</style>
+</head>
+<body>
+
+<div class="glow"></div>
+
+<div class="container">
+    <div class="rose">🌹</div>
+
+    <div class="shayari">
+        Jab se dekhi teri aankhe,<br>
+        ab kahan sharab peete hai 😇💖<br><br>
+
+        Ye chaand, ye mausam, ye mehfil, ye nazare,<br>
+        ye taare, ye sitaare…<br>
+        Sab tere aage feeka hai 🎀💖🎀
+    </div>
+
+    <div class="names">
+        — Amit 💌 Radhika ji
+    </div>
+</div>
+
+</body>
+</html>
